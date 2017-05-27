@@ -1,0 +1,3 @@
+Oracle SOA or Oracle service oriented architecture provides a enterprise level solution in integration applications. It provides an advance environment of components to develop secure, and monitor service oriented architecture. Oracle SOA Suite simplifies connectivity in whole cloud system from business to business.
+    Contact us at (+1) 650-585-2312 Oracle SOA Training at S & M Consultant which is one of the best institutes with certified trainers give you outstanding practical knowledge on Oracle SOA.  Request for a Demo from experts today to make yourself highly strong and practically sound on advance SOA technologies. 
+[Oracle SOA Training Online](http://smconsultant.com/oracle-soa-online-training-usa-uk-india-canada-singapore/) 
